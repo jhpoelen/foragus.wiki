@@ -14,7 +14,7 @@ While foragus can be used as a commandline tool, probably the easiest way to use
 
 (*future*) once the EOL collections write API is available, we are hoping to publish/update the checklists (or collections) straight into EOL.
 
-Note, if you simply want to regenerate the list, without making any changes, visit http://travis-ci.com/jhpoelen/foragus and login with your github credential (after getting access to foragus). Now, find the latest build and click "rebuild" to regenerate the archives.
+Note, if you simply want to regenerate the list, without making any changes, visit http://travis-ci.org/jhpoelen/foragus and login with your github credential (after getting access to foragus). Now, find the latest build and click "rebuild" to regenerate the archives.
 
 ## Questions?
 Please [open an issue](http://github.com/jhpoelen/foragus/issues/new) if you have any questions.
