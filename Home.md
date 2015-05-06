@@ -8,7 +8,7 @@ While foragus can be used as a commandline tool, probably the easiest way to use
 1. [open an issue](http://github.com/jhpoelen/foragus/issues/new) requesting permission to get write permissions 
 1. login to github and go to [the eol taxon list](https://github.com/jhpoelen/foragus/blob/master/src/test/resources/popular_eol_page_ids.csv) and click ```edit``` to starting changing or updating the list. 
 1. once you are done editing, click on ```commit changes``` to save the changes
-1. now, an automated process is started on http://travis-ci.com/jhpoelen/foragus 
+1. now, an automated process is started on http://travis-ci.org/jhpoelen/foragus 
 1. once the build is complete, inspect the end of the log file to find something like ```download_url: https://globi-travis.s3.amazonaws.com/jhpoelen/foragus/35/35.1/target/collections.zip```
 1. download the collections archive and use however appropriate. 
 
