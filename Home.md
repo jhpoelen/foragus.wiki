@@ -1,6 +1,6 @@
 Welcome to the foragus wiki!
 
-Foragus automatically generates taxonomic checklists (or collections) for provided EOL taxon ids. 
+Foragus automatically generates taxonomic checklists (or collections) for provided EOL taxon ids. For background and discussion related to this tool, please see https://github.com/jhpoelen/eol-globi-data/issues/80 .
 
 ## How to use Foragus?
 While foragus can be used as a commandline tool, probably the easiest way to use Foragus is to:
